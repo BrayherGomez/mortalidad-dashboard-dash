@@ -86,7 +86,7 @@ Pasos generales seguidos:
 6. Despliegue automático y obtención de una URL pública, por ejemplo:
 
    ```text
-   https://mortalidad-2019-brayher.onrender.com
+   https://mortalidad-dashboard-dash.onrender.com/
    ```
 
 *(Reemplazar por la URL real generada al momento del despliegue).*
@@ -110,8 +110,7 @@ Pasos generales seguidos:
 1. Clonar el repositorio:
 
    ```bash
-   git clone https://github.com/usuario/mortalidad_2019_dash.git
-   cd mortalidad_2019_dash
+   git clone https://github.com/BrayherGomez/mortalidad-dashboard-dash.git
    ```
 
 2. (Opcional) Crear y activar un entorno virtual:
